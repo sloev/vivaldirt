@@ -1,4 +1,4 @@
-// Live listener count via CORVAX topics (https://corvax.sloev.workers.dev/),
+// Live listener count via CORVAX topics (https://corvax.supernihil.party/),
 // following CORVAX's own presence example: one key per tab, a presence-only
 // peer, everyone on one topic watching who else is there.
 //
